@@ -12,6 +12,6 @@
 
 
 
-**sub.html(메인)에서 하는 역할**
+**sub.html(서브)에서 하는 역할**
 1. index.html 이미지 파일과, 텍스트 파일을 JSON 형식으로 파싱하여 전달하고, upload 폴더에 1번부터 그룹을 결정하여 sub.html로 전송한다.
 2. sub.html에서 전달받은 구릅화된 json형식 key값을 출력하여 표시한다.
